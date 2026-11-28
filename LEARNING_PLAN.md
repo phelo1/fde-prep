@@ -1,0 +1,37 @@
+# Learning plan
+
+Course names checked against the Anthropic Academy catalogue (anthropic.skilljar.com, linked from anthropic.com/learn) on 2026-11-28. All free.
+
+## Anthropic Academy, in order
+
+| # | Course | Why it matters for FDE | Target |
+|---|---|---|---|
+| 1 | Claude Platform 101 | API foundations: messages, models, tokens, the console | Week 1 |
+| 2 | Building with the Claude API | The core build course: tool use, RAG, prompt evals, agents and workflows | Weeks 1-3 |
+| 3 | Introduction to Model Context Protocol | Build MCP servers and clients in Python (tools, resources, prompts). The flagship's researcher is an MCP server | Week 3 |
+| 4 | Model Context Protocol: Advanced Topics | Sampling, notifications, transports: production MCP | Week 4 |
+| 5 | Claude Code 101 | Daily workflow with Claude Code | Week 2 |
+| 6 | Claude Code in Action | Long, hands-off, verified Claude Code sessions | Week 4 |
+| 7 | Introduction to subagents | Delegation and context management: the pattern both portfolio repos use | Week 5 |
+| 8 | Introduction to agent skills | Reusable instructions, distributing them across teams (a customer-rollout skill) | Week 5 |
+| 9 | Deploying Claude Enterprise with Confidence | The five rollout decisions (identity, access, governance, spend, visibility): the customer conversation an FDE leads | Week 6 |
+| 10 | AI Fluency for Builders | Framing problem-to-shipped-solution; useful language for interviews | Week 6 |
+
+Optional if a target customer is on a cloud: Claude with Amazon Bedrock, Claude on Google Cloud.
+
+Each finished course gets one line in the log below plus one thing applied to a portfolio repo (e.g. after #3, the flagship researcher ships as an MCP server).
+
+## Python, 45 min a day
+
+| Weeks | Focus | Practice in `practice/` |
+|---|---|---|
+| 1-2 | Data wrangling with stdlib + pandas: dicts, sorting, groupby, datetimes and time zones, JSON/CSV | log parsing, time windows, joins |
+| 3-4 | Calling APIs well: retries, backoff, rate limits, pagination, timeouts, typed results | flaky client, paginator, cache |
+| 5-6 | Agents and evals: tool-call loops, structured output validation, scoring against gold labels | tool router, eval scorer, citation checker |
+| 7-8 | Timed mock interviews: 45 min problem + 15 min explaining tradeoffs out loud | mixed, from past days, no notes |
+
+## Log
+
+| Date | Done |
+|---|---|
+| 2026-11-28 | Plan written; practice day 01 (3 problems) |
