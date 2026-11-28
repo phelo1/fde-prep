@@ -1,0 +1,23 @@
+# Practice index
+
+One folder per session: `problem.md` (the brief and a retro), `solution.py` (stdlib only), `test_solution.py`. Run everything with `python -m pytest practice` from the repo root.
+
+| Day | Week focus | Problems |
+|---|---|---|
+| [01](day01) | Mixed warm-up | Agent trace latency report (p50/p95), retry with full-jitter backoff, gap-aware cleanest window |
+| [02](day02) | Data wrangling | Sessionize events, GB settlement period → UTC across DST, latest version per id |
+| [03](day03) | Data wrangling | Join messy CSV exports with a match report, resample to half-hours with a fill limit, top-k per group |
+| [04](day04) | Data wrangling | Flatten/unflatten JSON, point-in-time (as-of) lookup with bisect, merge maintenance windows |
+| [05](day05) | Data wrangling | Snapshot diff, messy money → Decimal → per week (Form 37A style), pivot with totals |
+| [06](day06) | API clients | Cursor paginator with loop detection, token-bucket limiter with a fake clock, offset paging under inserts |
+| [07](day07) | API clients | Retry-After + deadline aware client, circuit breaker |
+| [08](day08) | API clients | TTL + LRU cache decorator, idempotency keys for write calls |
+| [09](day09) | API clients | Typed response validation with error paths, bounded fan-out with partial results |
+| [10](day10) | Agent tool loops | Tool registry → API tool specs + validated execution, agent loop with a scripted model and max-turns guard |
+| [11](day11) | Agent tool loops | Parallel tool calls with a per-run read cache, trimming history without orphaning tool results |
+| [12](day12) | Agents: structure + guardrails | Extract/validate JSON with a repair prompt, PII redaction then keyword routing with human fallback |
+| [13](day13) | Eval scorers | recall@k / precision@k / MRR / nDCG, SQuAD-style EM and token F1 |
+| [14](day14) | Eval scorers | Citation faithfulness checker (mini reviewer), paired bootstrap CI |
+| [15](day15) | Eval scorers | Classifier report and seeded-defect catch rate, CI regression gate, interval score + split conformal margin |
+
+Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `tool_result` blocks, `stop_reason`); the model is a scripted fake so tests run offline.

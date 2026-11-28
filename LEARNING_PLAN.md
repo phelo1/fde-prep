@@ -35,3 +35,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | Date | Done |
 |---|---|
 | 2026-11-28 | Plan written; practice day 01 (3 problems) |
+| 2026-11-28 | Practice days 02-15 drafted (data wrangling, API clients, agent tool loops, eval scorers; 64 tests green); interview pack: system design x3, STAR templates, 12 customer scenarios, requirement checklist |
