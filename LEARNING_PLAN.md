@@ -38,3 +38,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-11-28 | Practice days 02-15 drafted (data wrangling, API clients, agent tool loops, eval scorers; 64 tests green); interview pack: system design x3, STAR templates, 12 customer scenarios, requirement checklist |
 | 2026-11-29 | Practice day 16 (conformal / coverage / adaptive alpha) |
 | 2026-11-29 | Practice day 17 (London DST settlement periods, UTC conversion) |
+| 2026-11-30 | Practice day 18 (retry/backoff, idempotent dedupe, redaction) |
