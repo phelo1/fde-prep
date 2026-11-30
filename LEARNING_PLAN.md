@@ -46,3 +46,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-11-30 | Practice day 23 (chunk, word_freq, backoff_delays) |
 | 2026-11-30 | Practice day 24 (rolling_sum, invert, clamp) |
 | 2026-11-30 | Practice day 25 (parse_ts, dedupe_latest, token_bucket) |
+| 2026-12-01 | Practice day 26 (pass_rate, group_by, retry) |
