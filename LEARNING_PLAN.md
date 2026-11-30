@@ -42,3 +42,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-11-30 | Practice day 19 (token bucket, pagination, chunking) |
 | 2026-11-30 | Practice day 20 (LRU, merge intervals, JSON path) |
 | 2026-11-30 | Practice day 21 (group_by, top_k, flatten) |
+| 2026-11-30 | Practice day 22 (dedupe, moving average, parse_kv) |
