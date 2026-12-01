@@ -51,3 +51,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-01 | Practice day 29 (validate_rows, merge_configs, p95) |
 | 2026-12-01 | Practice day 30 (tool_error_rate, first_failure, redact) |
 | 2026-12-01 | Practice day 33 (parse_money, extract_json, weighted_mean) |
+| 2026-12-02 | Practice day 34 (parse_log_line, percentile_by_tool, error_burst) |
