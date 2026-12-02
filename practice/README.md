@@ -22,3 +22,4 @@ One folder per session: `problem.md` (the brief and a retro), `solution.py` (std
 
 Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `tool_result` blocks, `stop_reason`); the model is a scripted fake so tests run offline.
 | [38](day38) | Prompt templates, eval stats | render with missing-var errors, confusion matrix, macro F1 |
+| [39](day39) | Context windows, token budgets | newest-first message packing, sentence chunking, usage cost |

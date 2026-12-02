@@ -55,3 +55,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-02 | Practice day 36 (sse_events, route_model, rolling_dedupe_ids) |
 | 2026-12-02 | Practice day 37 (dispatch, pass_at_k, flaky_tasks) |
 | 2026-12-02 | Practice day 38 (render, confusion, macro_f1) |
+| 2026-12-02 | Practice day 39 (pack_messages, split_sentences, cost_usd) |
