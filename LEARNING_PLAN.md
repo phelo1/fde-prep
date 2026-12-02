@@ -57,3 +57,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-02 | Practice day 38 (render, confusion, macro_f1) |
 | 2026-12-02 | Practice day 39 (pack_messages, split_sentences, cost_usd) |
 | 2026-12-02 | Practice day 40 (validate_args, parallel_batches, summarize_latency) |
+| 2026-12-02 | Practice day 41 (bootstrap_ci, paired_wins, stratified_mean) |

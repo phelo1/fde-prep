@@ -24,3 +24,4 @@ Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `to
 | [38](day38) | Prompt templates, eval stats | render with missing-var errors, confusion matrix, macro F1 |
 | [39](day39) | Context windows, token budgets | newest-first message packing, sentence chunking, usage cost |
 | [40](day40) | Tool-call hygiene | arg validation, dependency batching, latency summary |
+| [41](day41) | Eval aggregation | bootstrap CI, paired wins, stratified mean |
