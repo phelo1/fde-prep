@@ -63,3 +63,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-03 | Practice day 44 (chunk_by_tokens, merge_streams, success_rate_by_tool) |
 | 2026-12-03 | Practice day 45 (group_runs, redact_keys, top_n_latency) |
 | 2026-12-03 | Practice day 46 (sliding_window_max, flatten_keys, retry_budget) |
+| 2026-12-03 | Practice day 47 (topo_order, parse_sse_data, exp_moving_avg) |
