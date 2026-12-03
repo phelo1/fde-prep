@@ -30,3 +30,4 @@ Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `to
 | [45](day45) | Run hygiene | run-length groups, nested redaction, top-n latency |
 | [46](day46) | Sliding windows and budgets | monotonic-deque max, key flattening, retry budget |
 | [47](day47) | Orchestration basics | dependency ordering, SSE parsing, EMA |
+| [50](day50) | Hygiene | order-preserving dedupe, clamping, unique errors |

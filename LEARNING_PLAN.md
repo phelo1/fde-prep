@@ -66,3 +66,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-03 | Practice day 47 (topo_order, parse_sse_data, exp_moving_avg) |
 | 2026-12-03 | Practice day 48 (merge_intervals_count, parse_retry_header, fan_in) |
 | 2026-12-03 | Practice day 49 (rank_by_cost, batch_retry_plan, window_hit_rate) |
+| 2026-12-04 | Practice day 50 (dedupe_preserve, clip_scores, first_n_unique_errors) |
