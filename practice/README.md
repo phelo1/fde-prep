@@ -28,3 +28,4 @@ Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `to
 | [42](day42) | Eval and agent hygiene | nDCG, circuit breaker, min-max normalize |
 | [43](day43) | Run bookkeeping | tool-call dedupe, token bucket, longest success run |
 | [45](day45) | Run hygiene | run-length groups, nested redaction, top-n latency |
+| [46](day46) | Sliding windows and budgets | monotonic-deque max, key flattening, retry budget |
