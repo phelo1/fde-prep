@@ -59,3 +59,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-02 | Practice day 40 (validate_args, parallel_batches, summarize_latency) |
 | 2026-12-02 | Practice day 41 (bootstrap_ci, paired_wins, stratified_mean) |
 | 2026-12-03 | Practice day 42 (ndcg_at_k, circuit_breaker, normalize_scores) |
+| 2026-12-03 | Practice day 43 (dedupe_tool_calls, token_bucket, longest_success_run) |
