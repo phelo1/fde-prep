@@ -37,3 +37,4 @@ Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `to
 | [54](day54) | RAG and rates | overlapping chunks, count_by, windowed error rate |
 | [55](day55) | Dedupe and splits | consecutive dedupe, p50/p90, largest-remainder split |
 | [56](day56) | Merge and routing | zip-longest merge, rolling error rate, model tier pick |
+| [57](day57) | Batching and alerts | size-bound batching, first duplicate, EWMA alert |

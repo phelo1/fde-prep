@@ -73,3 +73,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-04 | Practice day 54 (chunk_text, count_by, error_rate_window) |
 | 2026-12-04 | Practice day 55 (dedupe_consecutive, p50_p90, budget_split) |
 | 2026-12-04 | Practice day 56 (zip_longest_merge, rolling_error_rate, pick_model) |
+| 2026-12-04 | Practice day 57 (batch_by_size, first_duplicate, ewma_alert) |
