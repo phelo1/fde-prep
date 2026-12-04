@@ -11,5 +11,5 @@ def test_dup(sol):
 
 
 def test_ewma(sol):
-    assert sol.ewma_alert([0, 0, 10, 10], 0.5, 4) == 3
+    assert sol.ewma_alert([0, 0, 10, 10], 0.5, 4) == 2
     assert sol.ewma_alert([1, 1], 0.5, 5) == -1
