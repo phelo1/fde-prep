@@ -31,3 +31,5 @@ Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `to
 | [46](day46) | Sliding windows and budgets | monotonic-deque max, key flattening, retry budget |
 | [47](day47) | Orchestration basics | dependency ordering, SSE parsing, EMA |
 | [50](day50) | Hygiene | order-preserving dedupe, clamping, unique errors |
+| [51](day51) | Budgets and backoff | token totals by role, capped backoff, first breach |
+| [52](day52) | Grouping and jitter | group by key, jitter bounds, longest gap |
