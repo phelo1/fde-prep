@@ -33,3 +33,5 @@ Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `to
 | [50](day50) | Hygiene | order-preserving dedupe, clamping, unique errors |
 | [51](day51) | Budgets and backoff | token totals by role, capped backoff, first breach |
 | [52](day52) | Grouping and jitter | group by key, jitter bounds, longest gap |
+| [53](day53) | Streams | moving median, partition, tokens/sec |
+| [54](day54) | RAG and rates | overlapping chunks, count_by, windowed error rate |
