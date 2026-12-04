@@ -71,3 +71,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-04 | Practice day 52 (group_by_key, jitter_bounds, longest_gap) |
 | 2026-12-04 | Practice day 53 (moving_median, partition_by, tokens_per_second) |
 | 2026-12-04 | Practice day 54 (chunk_text, count_by, error_rate_window) |
+| 2026-12-04 | Practice day 55 (dedupe_consecutive, p50_p90, budget_split) |

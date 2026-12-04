@@ -35,3 +35,4 @@ Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `to
 | [52](day52) | Grouping and jitter | group by key, jitter bounds, longest gap |
 | [53](day53) | Streams | moving median, partition, tokens/sec |
 | [54](day54) | RAG and rates | overlapping chunks, count_by, windowed error rate |
+| [55](day55) | Dedupe and splits | consecutive dedupe, p50/p90, largest-remainder split |
