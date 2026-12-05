@@ -79,3 +79,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-05 | Practice day 60 (window_sums, merge_counts, first_over) |
 | 2026-12-05 | Practice day 61 (dedupe_ids, p_over, backoff_total) |
 | 2026-12-05 | Practice day 62 (group_counts, last_n, cost_per_1k) |
+| 2026-12-05 | Practice day 63 (first_n, mean_or_zero, tally_status) |
