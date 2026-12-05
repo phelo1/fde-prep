@@ -41,3 +41,4 @@ Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `to
 | [58](day58) | Windows and headers | distinct-in-window, sorted unique merge, Retry-After parse |
 | [62](day62) | Counts and costs | group counts, last n, cost per 1k tokens |
 | [63](day63) | Basics and status codes | first n, mean or zero, status tally |
+| [64](day64) | Nested access | safe_get, consecutive pairs, slowest tool |
