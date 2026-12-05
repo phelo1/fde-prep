@@ -76,3 +76,5 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-04 | Practice day 57 (batch_by_size, first_duplicate, ewma_alert) |
 | 2026-12-05 | Practice day 58 (count_distinct_window, merge_sorted_unique, retry_after_seconds) |
 | 2026-12-05 | Practice day 59 (running_max, top_k_frequent, clamp_tokens) |
+| 2026-12-05 | Practice day 60 (window_sums, merge_counts, first_over) |
+| 2026-12-05 | Practice day 61 (dedupe_ids, p_over, backoff_total) |
