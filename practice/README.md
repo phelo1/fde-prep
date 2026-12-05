@@ -39,3 +39,4 @@ Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `to
 | [56](day56) | Merge and routing | zip-longest merge, rolling error rate, model tier pick |
 | [57](day57) | Batching and alerts | size-bound batching, first duplicate, EWMA alert |
 | [58](day58) | Windows and headers | distinct-in-window, sorted unique merge, Retry-After parse |
+| [62](day62) | Counts and costs | group counts, last n, cost per 1k tokens |
