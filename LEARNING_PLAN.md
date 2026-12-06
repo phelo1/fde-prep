@@ -82,3 +82,5 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-05 | Practice day 63 (first_n, mean_or_zero, tally_status) |
 | 2026-12-05 | Practice day 64 (safe_get, chunk_pairs, slowest_tool) |
 | 2026-12-05 | Practice day 65 (count_status_codes, last_success_index, merge_usage) |
+| 2026-12-06 | Practice day 66 (unique_sorted, retry_delays, error_ratio) |
+| 2026-12-06 | Practice day 67 (count_words, first_error_index, sum_tokens) |

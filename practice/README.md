@@ -43,3 +43,4 @@ Message shapes in days 10-12 follow the Anthropic Messages API (`tool_use` / `to
 | [63](day63) | Basics and status codes | first n, mean or zero, status tally |
 | [64](day64) | Nested access | safe_get, consecutive pairs, slowest tool |
 | [65](day65) | Counting and merging | status counts, last success, merge usage |
+| [67](day67) | Counting and scanning | word count, first error index, sum tokens |
