@@ -84,3 +84,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-05 | Practice day 65 (count_status_codes, last_success_index, merge_usage) |
 | 2026-12-06 | Practice day 66 (unique_sorted, retry_delays, error_ratio) |
 | 2026-12-06 | Practice day 67 (count_words, first_error_index, sum_tokens) |
+| 2026-12-06 | Practice day 69 (flatten_once, retry_until, median) |
