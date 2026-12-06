@@ -87,3 +87,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-06 | Practice day 69 (flatten_once, retry_until, median) |
 | 2026-12-06 | Practice day 70 (zip_dicts, first_n_errors, mode) |
 | 2026-12-06 | Practice day 71 (invert_counts, last_error, cumulative) |
+| 2026-12-06 | Practice day 72 (group_by_len, first_success, diff_keys) |
