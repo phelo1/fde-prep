@@ -92,3 +92,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-07 | Practice day 74 (running_total, first_failure, only_in_first) |
 | 2026-12-07 | Practice day 75 (max_streak, last_failure, union_sorted) |
 | 2026-12-07 | Practice day 76 (min_gap, first_slow, intersect_sorted) |
+| 2026-12-07 | Practice day 77 (max_gap, last_slow, symmetric_diff_sorted) |
