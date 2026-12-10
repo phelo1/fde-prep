@@ -94,3 +94,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-07 | Practice day 76 (min_gap, first_slow, intersect_sorted) |
 | 2026-12-07 | Practice day 77 (max_gap, last_slow, symmetric_diff_sorted) |
 | 2026-12-07 | Practice day 78 (range_of, last_n_errors, subset_keys) |
+| 2026-12-10 | Practice day 81 (first_n_ok, drop_keys_ordered, longest_run) |
