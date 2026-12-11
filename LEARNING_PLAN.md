@@ -98,3 +98,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-10 | Practice day 82 (last_n_ok, rename_keys, longest_increasing_run) |
 | 2026-12-11 | Practice day 83 (ok_rate, merge_prefer_new, longest_decreasing_run) |
 | 2026-12-11 | Practice day 84: 45-min timed mock (agent tool loop) |
+| 2026-12-12 | Practice day 85: 30-min timed mock (rate-limited batch caller) |
