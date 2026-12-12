@@ -100,3 +100,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-11 | Practice day 84: 45-min timed mock (agent tool loop) |
 | 2026-12-12 | Practice day 85: 30-min timed mock (rate-limited batch caller) |
 | 2026-12-12 | Practice day 86 (exact_match_rate, first_regression, flaky_cases) |
+| 2026-12-12 | Practice day 87 (pass_rate_by_tag, worst_tag, newly_failing) |
