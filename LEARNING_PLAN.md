@@ -103,3 +103,4 @@ Each finished course gets one line in the log below plus one thing applied to a 
 | 2026-12-12 | Practice day 87 (pass_rate_by_tag, worst_tag, newly_failing) |
 | 2026-12-13 | Practice day 88 (fixed_cases, score_delta, tag_counts) |
 | 2026-12-13 | Practice day 89 (regressed_cases, pass_rate, tag_pass_rates) |
+| 2026-12-13 | Practice day 90 (unchanged_cases, fail_rate, best_tag) |
